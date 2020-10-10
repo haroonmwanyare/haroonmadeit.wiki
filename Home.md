@@ -5,4 +5,10 @@
 
 ## The man is known well known
 
- by his love of computers and  
+ by his love of computers and 
+
+# The Beginning of the Cybergod Project
+
+The codename CYBERGOD came from his enthusiastic character of becoming an elite hacker, to serve his nation and the world someday on the CYBERSPACE. 
+For the project to become a reality his best friend by the name MIKE JOSEPH MUNDODZI was included, which makes him a cofounder of the CYBERGOD. 
+Being successful was a dream for these two inquisitive characters as they always talked about money, success and hacking every time they made conversations

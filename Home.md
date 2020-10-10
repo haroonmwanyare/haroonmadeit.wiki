@@ -5,7 +5,7 @@
 
 ## The man is known well known
 
- by his love of computers and 
+ By his love of computers and Gaming
 
 # The Beginning of the Cybergod Project
 
